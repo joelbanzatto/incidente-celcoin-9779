@@ -170,7 +170,7 @@ export default function Flow() {
         </div>
         <div className="bg-white rounded-xl border border-slate-200 p-4 overflow-auto">
           <img
-            src="/flow.svg"
+            src="/flow.png"
             alt="Diagrama de sequência do fluxo de pagamento e incidente Celcoin"
             className="w-full h-auto"
           />
